@@ -1,6 +1,6 @@
 # The Weekly AI Edge
 
-> Daan's personal hub: guides from his own setup (a crypto trading bot and an AI agent on a VPS), and research summaries of AI tools with dated prices. Nothing here is financial advice. Last updated 2026-11-22.
+> Daan's personal hub: guides from his own setup (a crypto trading bot and an AI agent on a VPS), and research summaries of AI tools with dated prices. Nothing here is financial advice. Last updated 2026-11-27.
 
 Reviews are written by Daan: a Dutch former banker (23 years in international finance) who runs his businesses from Rotterdam, the Netherlands. Most reviews are researched assessments, read from the vendor's own pages and from what other buyers report; where we ran a tool ourselves, the review says so. Our own stack: a Hostinger VPS for our autonomous AI agents, Replit and Claude.
 
