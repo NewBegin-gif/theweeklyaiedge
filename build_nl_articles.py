@@ -38,7 +38,7 @@ ARTICLES = {
             <h2>De drie bouwstenen</h2>
             <ul>
                 <li><strong>Een exchange met een goede API.</strong> Ik gebruik Bitvavo: EU-gereguleerd, eurorekening, en een uitstekend gedocumenteerde API. Belangrijk: geef je API-sleutels alléén handelsrechten, nooit opnamerechten.</li>
-                <li><strong>Een plek waar je code draait.</strong> Mijn bot draait op Replit en wordt daar 24/7 gehost. Je kunt ook een eigen VPS gebruiken — daarover meer in <a href="ai-agent-kopen.html">mijn artikel over AI-agents</a>.</li>
+                <li><strong>Een plek waar je code draait.</strong> Mijn bot draait op een eigen server, 24/7. Je kunt ook een eigen VPS gebruiken — daarover meer in <a href="ai-agent-kopen.html">mijn artikel over AI-agents</a>.</li>
                 <li><strong>Regels die je begrijpt.</strong> Dit is de belangrijkste. Ik bespreek mijn handelsstrategieën met een AI-assistent, lees er boeken over en laat pas iets live gaan als ik élke regel zelf kan uitleggen. Code die je niet begrijpt, is geen systeem maar een gok.</li>
             </ul>
             <div class="crosslink-box">
@@ -86,7 +86,7 @@ ARTICLES = {
             <h2>Wat je daadwerkelijk bouwt</h2>
             <ul>
                 <li><strong>Een exchange-koppeling.</strong> Mijn bot handelt via <a href="https://aibuildermarketplace.com/b2b/bitvavo-trading-bot/" target="_blank">de API van Bitvavo</a> — EU-gereguleerd en euro-gebaseerd, wat het voor een Europeaan aanzienlijk eenvoudiger maakt.</li>
-                <li><strong>Een draaiende machine.</strong> De code zelf bouwde ik met <a href="https://aibuildermarketplace.com/b2b/replit-trading-bot/" target="_blank">de AI-agent van Replit</a>, waar hij ook 24/7 gehost wordt. Programmeerervaring had ik niet; discussiëren met een AI over handelsregels kan iedereen leren.</li>
+                <li><strong>Een draaiende machine.</strong> De code zelf bouwde ik met <a href="https://aibuildermarketplace.com/b2b/replit-trading-bot/" target="_blank">de AI-agent van Replit</a>, en hij draait nu 24/7 op een eigen server. Programmeerervaring had ik niet; discussiëren met een AI over handelsregels kan iedereen leren.</li>
                 <li><strong>Een dashboard dat je vertrouwt.</strong> Kapitaal, posities, beslissingen, resultaat — in één oogopslag. Zonder zicht op wat je systeem doet, is "passief" gewoon een ander woord voor "blind".</li>
             </ul>
             <div class="crosslink-box">

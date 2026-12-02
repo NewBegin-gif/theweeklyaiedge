@@ -85,7 +85,7 @@
 
 <h2>The difference between read-only and trade-only API keys</h2>
 <p>This is where it gets important. When you create an API key, you can assign permissions: <strong>read-only</strong> (only fetching balance and order history), <strong>trade</strong> (placing and canceling orders), and <strong>withdraw</strong> (moving money to an external address). That last option — withdraw — I have <em>never</em> turned on. Why? Because if an attacker ever gets access to my bot or my VPS, they could place orders, but they could never send my euros or bitcoin to their own wallet.</p>
-<p>My bot runs on Replit (the AI agent wrote the code), and so does its dashboard. That environment is reasonably secure, but I'm not going to risk one bug in the code or one leaked environment variable leading to a cleaned-out exchange account. Trade-only keys are the standard I recommend to everyone.</p>
+<p>My bot runs on its own server (Replit's AI agent wrote the code), and so does its dashboard. That environment is reasonably secure, but I'm not going to risk one bug in the code or one leaked environment variable leading to a cleaned-out exchange account. Trade-only keys are the standard I recommend to everyone.</p>
 
 
 
