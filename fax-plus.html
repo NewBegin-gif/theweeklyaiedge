@@ -18,8 +18,8 @@
         @media (max-width: 900px) { .layout-wrapper { grid-template-columns: 1fr; gap: 2rem; } .sticky-sidebar { position: static !important; } }
         h1 { font-size: 2.5rem; margin-bottom: 2rem; color: #fff; line-height: 1.2; font-weight: 800; }
         h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
-        p { margin-bottom: 1.25rem; color: #b6c2d3; font-size: 1.15rem; }
-        ul { margin: 1.5rem 0; padding-left: 1.5rem; color: var(--text-muted); font-size: 1.1rem; }
+        p { margin-bottom: 1.25rem; color: #dbe4ef; font-size: 1.2rem; }
+        ul { margin: 1.5rem 0; padding-left: 1.5rem; color: #d3dde9; font-size: 1.2rem; }
         li { margin-bottom: 0.8rem; }
         strong { color: var(--text-main); }
         .crosslink-box { background-color: rgba(56, 189, 248, 0.05); border-left: 4px solid var(--accent); padding: 1.5rem; margin: 3rem 0; border-radius: 0 8px 8px 0; }
@@ -47,7 +47,7 @@
         .network-title { color: #fff; font-size: 1.3rem; font-weight: bold; margin-bottom: 0.5rem; }
         .network-desc { color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; }
 
-        .footer-strip { background-color: #030712; padding: 2rem 5%; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); font-size: 0.85rem; color: #64748b; }
+        .footer-strip { background-color: #030712; padding: 2rem 5%; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); font-size: 0.85rem; color: #a9b8cb; }
     </style>
   <link rel="canonical" href="https://aibuildermarketplace.com/b2b/fax-plus-review/">
   <meta name="description" content="Fax.Plus offers an API and an MCP server so AI agents can send and receive faxes. What the vendor says, what we read, and what we did not test.">
@@ -74,16 +74,16 @@
         <main>
             <h1>Fax.Plus API and MCP server for AI agents</h1>
             <p>Fax.Plus, part of Alohi, offers an API and an MCP server so that an AI assistant can send and receive faxes. Alohi sent us a short description on 8 December 2026 and replaced it with a corrected one on 18 December 2026 (the MCP server is not available on HIPAA or PHIPA accounts); it is quoted below as their words.</p>
-            <blockquote style="border-left:4px solid var(--accent);margin:2rem 0;padding:0.5rem 1.5rem;color:var(--text-muted)"><p>Fax.Plus gives AI agents a fax line: with its MCP server, Claude, ChatGPT or any MCP client can send, receive and track faxes. Useful for legal, finance and any workflow that still runs on fax.</p><p style="font-size:0.9rem">Alohi, the maker of Fax.Plus, in a message to us, updated on 18 December 2026. This is the vendor&rsquo;s claim, not our finding.</p></blockquote>
+            <blockquote style="border-left:4px solid var(--accent);margin:2rem 0;padding:0.5rem 1.5rem;color:#d3dde9"><p>Fax.Plus gives AI agents a fax line: with its MCP server, Claude, ChatGPT or any MCP client can send, receive and track faxes. Useful for legal, finance and any workflow that still runs on fax.</p><p style="font-size:0.9rem">Alohi, the maker of Fax.Plus, in a message to us, updated on 18 December 2026. This is the vendor&rsquo;s claim, not our finding.</p></blockquote>
             <h2>What the assistant can do</h2>
             <p>According to Alohi, the assistant can send faxes, search and download received faxes, track delivery and fax reports, and manage contacts, fax numbers and the outbox.</p>
             <p>Example prompts from Alohi: &ldquo;Help me send a fax.&rdquo; &ldquo;Show me the faxes I received today.&rdquo; &ldquo;What is the delivery status of my latest fax?&rdquo;</p>
             <h2>How to connect</h2>
             <p>It is a hosted server at https://mcp.fax.plus/mcp. Sign-in is OAuth on every paid plan from Basic; Personal Access Tokens are for Enterprise. The MCP server is not available on HIPAA or PHIPA accounts. Alohi&rsquo;s step-by-step guides: <a href="https://www.fax.plus/resources/feature/ai/connect-fax-plus-to-claude-mcp" style="color:var(--accent)" rel="nofollow noopener">Claude</a>, <a href="https://www.fax.plus/resources/feature/ai/connect-fax-plus-to-chatgpt-mcp" style="color:var(--accent)" rel="nofollow noopener">ChatGPT</a> and the <a href="https://apidoc.fax.plus/get-started/fax-plus-mcp" style="color:var(--accent)" rel="nofollow noopener">MCP documentation</a>.</p>
             <h2>MCP or API: who needs which</h2>
-            <ul><li><strong>MCP server:</strong> included from the Basic plan, for people who want to fax through an AI assistant.</li><li><strong>REST API:</strong> a separate offer on Enterprise, for developers who build faxing into their own software (<a href="https://www.fax.plus/fax-api" style="color:var(--accent)" rel="nofollow noopener">Fax.Plus API</a>).</li></ul>
+            <ul><li><strong>MCP server:</strong> included from the Basic plan, for people who want to fax through an AI assistant.</li><li><strong>REST API:</strong> a separate offer on Enterprise, for developers who build faxing into their own software (<a href="https://www.fax.plus/fax-api" style="color:var(--accent)" rel="nofollow noopener">Fax.Plus API</a>).</li><li><strong>Free plan:</strong> web app only. The free plan is for trying the web app; the MCP needs Basic.</li></ul>
             <h2>What we read, and what we did not test</h2>
-            <p>We read Fax.Plus&rsquo;s own MCP page and pricing page on 9 December 2026, and Alohi&rsquo;s documentation again on 18 December 2026. The MCP route needs a paid plan starting with Basic, which was $6.99 a month billed yearly when we read the pricing page. The free plan covers 10 pages in total and is good for trying the web app, but it does not include the MCP server. Receiving faxes needs a paid plan. Plans change, so check the live price before you buy.</p>
+            <p>We read Fax.Plus&rsquo;s own MCP page and pricing page on 9 December 2026, and Alohi&rsquo;s documentation again on 18 December 2026. The MCP route needs a paid plan starting with Basic, which was $6.99 a month billed yearly when we read the pricing page. The free plan covers 10 pages in total and is for trying the web app. The free plan is for trying the web app; the MCP needs Basic. Receiving faxes needs a paid plan. Plans change, so check the live price before you buy.</p>
             <p>We have not run the MCP server or the API, and this page has no screenshot of our own for that reason. Nothing on this page is a test result.</p>
             <h2>Who it may suit</h2>
             <p>Teams in legal, finance and other fields where documents still move by fax, and that want an AI assistant to handle sending or checking them.</p>
@@ -95,7 +95,7 @@
             <img width="32" height="32" src="https://www.google.com/s2/favicons?domain=fax.plus&sz=128" alt="Fax.Plus logo" class="sidebar-logo">
             <div class="sidebar-title">Fax.Plus API and MCP</div>
             <a href="https://ref.alohi.com/lgc1tc" target="_blank" class="btn-sidebar" rel="sponsored nofollow noopener">See the Fax.Plus API and MCP page &rarr;</a>
-            <div style="font-size: 0.75rem; color: #475569;">Affiliate link: we may earn a commission if you sign up, at no extra cost to you. Price read 2026-12-09.</div>
+            <div style="font-size: 0.8rem; color: #a9b8cb;">Affiliate link: we may earn a commission if you sign up, at no extra cost to you. Price read 2026-12-09.</div>
         </aside>
     </div>
 
